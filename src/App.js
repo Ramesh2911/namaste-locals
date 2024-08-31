@@ -2,6 +2,7 @@ import './App.css';
 import Common from './helpers/common';
 import Router from './router/Router';
 
+
 function App(props) {
   return (
     <div className="App">
@@ -10,4 +11,3 @@ function App(props) {
   );
 }
 
-export default Common(App);
